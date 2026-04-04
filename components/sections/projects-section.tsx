@@ -15,6 +15,14 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: "Planner Inteligente",
+    description: "Aplicativo de planejamento inteligente com agendamento automático de tarefas, priorização dinâmica, tema claro/escuro e persistência de dados. Funciona offline com localStorage.",
+    technologies: ["HTML5", "CSS3", "JavaScript ES6+", "localStorage", "Drag & Drop"],
+    githubUrl: "https://github.com/SEU_USUARIO/planner-inteligente",
+    liveUrl: "https://planner-inteligente.vercel.app",
+    featured: true,
+  },
+  {
     title: "E-Commerce Platform",
     description: "Plataforma completa de e-commerce com sistema de pagamentos, gestão de estoque e painel administrativo. Arquitetura escalável com microserviços.",
     technologies: ["Next.js", "Node.js", "PostgreSQL", "Stripe", "Redis"],
