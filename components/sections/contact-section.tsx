@@ -59,8 +59,8 @@ export function ContactSection() {
   }
 
   const socialLinks = [
-    { icon: Github, href: "https://github.com/gustavomelosilva", label: "GitHub", color: "hover:text-neon-green" },
-    { icon: Linkedin, href: "https://linkedin.com/in/gustavomelosilva", label: "LinkedIn", color: "hover:text-neon-blue" },
+    { icon: Github, href: "https://github.com/shadowdev0101", label: "GitHub", color: "hover:text-neon-green" },
+    { icon: Linkedin, href: "https://www.linkedin.com/in/gustavo-software-br/", label: "LinkedIn", color: "hover:text-neon-blue" },
     { icon: Mail, href: "mailto:gustavosm10000@gmail.com", label: "Email", color: "hover:text-neon-purple" },
   ]
 

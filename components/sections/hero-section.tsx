@@ -154,7 +154,7 @@ export function HeroSection() {
               )}
             >
               <a 
-                href="https://github.com/gustavomelosilva"
+                href="https://github.com/shadowdev0101"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2 text-muted-foreground hover:text-neon-green transition-colors"
@@ -163,7 +163,7 @@ export function HeroSection() {
                 <Github className="w-6 h-6" />
               </a>
               <a 
-                href="https://linkedin.com/in/gustavomelosilva"
+                href="https://www.linkedin.com/in/gustavo-software-br/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2 text-muted-foreground hover:text-neon-blue transition-colors"
